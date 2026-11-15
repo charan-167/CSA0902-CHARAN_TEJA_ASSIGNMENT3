@@ -1,3 +1,4 @@
+# CSA0902-CHARAN_TEJA_ASSIGNMENT3
 # CSA09 - Java Programming Assignment 3 (CO3)
 ## Exception Handling and Multithreading
 
@@ -9,10 +10,10 @@
 ---
 
 ### Pair-Work Student Details
-- **Student A:** [Name] | **Register Number:** [RegisterNumber_A]
-- **Student B:** [Name] | **Register Number:** [RegisterNumber_B]
+- **Student A:** Charan Teja | **GitHub:** charan-167
+- **Student B:** [Partner Name] | **Register Number:** [Partner Register Number]
 - **Java Version:** OpenJDK 17.0.21 LTS / HotSpot 64-Bit Server VM
-- **GitHub Repository:** `CSA09-<RegisterNumber>-Assignment3`
+- **GitHub Repository:** `https://github.com/charan-167/CSA0902-CHARAN_TEJA_ASSIGNMENT3.git`
 
 ---
 

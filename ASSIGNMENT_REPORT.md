@@ -8,13 +8,13 @@
 ---
 
 ## Group Information & Repository Metadata
-- **Student A Name:** [Student A Full Name]
-- **Student A Register Number:** [RegisterNumber_A]
+- **Student A Name:** Charan Teja
+- **Student A Register Number:** CSA0902
 - **Student B Name:** [Student B Full Name]
 - **Student B Register Number:** [RegisterNumber_B]
 - **Java Platform:** OpenJDK 17.0.21 LTS (64-Bit Server VM, build 17.0.21.0.2+1-LTS)
 - **Host OS:** Windows 11 / x86_64
-- **GitHub Repository Link (Student A):** `https://github.com/<StudentA_Username>/CSA09-<RegisterNumber_A>-Assignment3`
+- **GitHub Repository Link (Student A):** `https://github.com/charan-167/CSA0902-CHARAN_TEJA_ASSIGNMENT3.git`
 - **GitHub Repository Link (Student B):** `https://github.com/<StudentB_Username>/CSA09-<RegisterNumber_B>-Assignment3`
 
 ---
