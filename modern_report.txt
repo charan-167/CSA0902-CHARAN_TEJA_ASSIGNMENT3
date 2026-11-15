@@ -1,0 +1,3 @@
+=== DAILY CONSOLIDATED SALES REPORT ===
+Store [store_1.txt] Total: $425.50
+Store [store_2.txt] Total: $620.00
